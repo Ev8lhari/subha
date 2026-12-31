@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090911">
+  <title>Beautiful You ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <main id="app">
+    <section class="scene intro active" id="intro">
+      <div class="stars" aria-hidden="true"></div>
+      <p class="eyebrow">A little surprise is waiting for you</p>
+      <h1>It’s a little too dark<br><em>in here…</em></h1>
+      <p class="sub">Can you help me switch on the light?</p>
+      <button class="bulb-button" id="bulbButton" aria-label="Tap the bulb to turn on the light">
+        <span class="bulb-glow"></span><span class="bulb">💡</span>
+        <span class="tap-label">TAP THE BULB</span>
+      </button>
+    </section>
+
+    <section class="scene wake" id="wake">
+      <p class="eyebrow">Knock knock…</p>
+      <div class="window" id="window">
+        <div class="knock kn1">✊</div><div class="knock kn2">✊</div>
+        <div class="character" aria-label="Animated 3D-style man wearing a hoodie and jeans">
+          <div class="head"><div class="hair"></div><div class="face"><i></i><i></i><b></b></div></div>
+          <div class="neck"></div>
+          <div class="hood"></div>
+          <div class="body"><div class="hoodie-pocket"></div><div class="drawstring d1"></div><div class="drawstring d2"></div></div>
+          <div class="arm left-arm"></div><div class="arm right-arm"></div>
+          <div class="leg left-leg"></div><div class="leg right-leg"></div>
+          <div class="shoe left-shoe"></div><div class="shoe right-shoe"></div>
+        </div>
+      </div>
+      <h2>Hey, sleepyhead! 🌞</h2>
+      <p class="sub">Wake up, beautiful… I have a surprise for you.</p>
+      <button class="primary" id="wakeButton">Okay, I’m awake 💗</button>
+    </section>
+
+    <section class="scene cake-scene" id="cakeScene">
+      <p class="eyebrow">Make a wish, my love</p>
+      <h2>A birthday wish just for you</h2>
+      <p class="sub">Take a deep breath… then blow out your candle.</p>
+      <div class="cake-wrap">
+        <div class="flame" id="flame"></div>
+        <div class="candle"></div>
+        <div class="cake"><div class="icing"></div><div class="cake-side"></div><div class="cake-base"></div></div>
+        <div class="cake-shadow"></div>
+      </div>
+      <button class="primary" id="blowButton">🌬️ Blow the candle</button>
+      <p class="tiny">A little tap is all the magic this screen needs.</p>
+    </section>
+
+    <section class="scene message-scene" id="messageScene">
+      <div class="sparkle">✦ ✧ ✦</div>
+      <p class="eyebrow">For my favourite person</p>
+      <h1>Happy Birthday,<br><em>Nagasubhashini!</em> 🎂</h1>
+      <div class="letter tamil-letter">
+        <p>🌍புவியே புத்தாண்டை வரவேற்க🎉</p>
+        <p>😊புன்னகையுடன் காத்திருக்கும் வேளையில் உன்னுடன்🫵</p>
+        <p>🛤புதிய பயணத்தை பூரிப்புடன் தொடங்க காத்திருக்கும்⏳</p>
+        <p>😁புதிய அந்நியனின்🥳</p>
+        <p>🎂பிறந்தநாள் வாழ்த்துக்கள்🎊</p>
+        <p class="sign">Happy Birthday to My Jagiya! ❤️</p>
+      </div>
+      <button class="primary" id="celebrateStart">Let’s celebrate! 🎉</button>
+    </section>
+
+    <section class="scene count-scene" id="countScene">
+      <p class="eyebrow">23 little celebrations for you</p>
+      <h2>One press for every beautiful year</h2>
+      <div class="count-number" id="countNumber">0<span>/23</span></div>
+      <div class="progress"><div id="progressFill"></div></div>
+      <p class="sub" id="countText">Ready? Make each one count. 💖</p>
+      <button class="celebrate-button" id="celebrateButton">Celebrate ✨</button>
+      <p class="tiny">Tap the button 23 times to unlock your next surprise.</p>
+    </section>
+
+    <section class="scene final-scene" id="finalScene">
+      <div class="confetti" aria-hidden="true"></div>
+      <p class="eyebrow">And just like that…</p>
+      <h1>You’re stepping into<br><em>24! 🥂</em></h1>
+      <p class="sub">23 years of wonderful memories, and a whole new chapter waiting to bloom.</p>
+      <div class="final-note">May 24 be your brightest, happiest and most beautiful chapter yet. I’ll be cheering for you in every little moment. 💕</div>
+      <button class="primary" id="galleryButton">See the beautiful you 📸</button>
+    </section>
+
+    <section class="scene gallery-scene" id="galleryScene">
+      <p class="eyebrow">Every picture, a little piece of magic</p>
+      <h1>Beautiful <em>You</em> 🌷</h1>
+      <p class="sub">Four moments. Countless reasons to adore you.</p>
+      <div class="gallery">
+        <figure><img src="assets/photos/photo1.jpg" alt="Beautiful You — photo 1"><figcaption>That lovely smile</figcaption></figure>
+        <figure><img src="assets/photos/photo2.jpg" alt="Beautiful You — photo 2"><figcaption>My favourite view</figcaption></figure>
+        <figure><img src="assets/photos/photo3.jpg" alt="Beautiful You — photo 3"><figcaption>Little moments</figcaption></figure>
+        <figure><img src="assets/photos/photo4.jpg" alt="Beautiful You — photo 4"><figcaption>Always you</figcaption></figure>
+      </div>
+      <p class="closing">To more birthdays, more new beginnings, and more beautiful memories together. ❤️</p>
+      <button class="text-button" id="replayButton">Replay the surprise ↺</button>
+    </section>
+  </main>
+  <audio id="bgMusic" src="assets/birthday-ambience.wav" loop preload="auto"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music" title="Background music">♫ <span>Music on</span></button>
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>

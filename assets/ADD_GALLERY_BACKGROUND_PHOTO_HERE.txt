@@ -1,0 +1,1 @@
+Add your chosen full-screen gallery background photo here and name it exactly gallery-background.jpg. It will appear behind all four gallery photos with a dark overlay for readable text.
